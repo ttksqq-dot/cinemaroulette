@@ -1,54 +1,52 @@
 {
-  "updated_at": "2026-12-03T07:16:47+09:00",
+  "updated_at": "2026-12-09T21:13:02+09:00",
   "week_label": [
+    "https://www.netflix.com/watch/81901411",
     "https://www.netflix.com/watch/81212809",
-    "https://www.netflix.com/watch/81749470",
     "https://www.netflix.com/watch/81661161",
-    "https://www.netflix.com/watch/81952500",
-    "https://www.netflix.com/watch/81486332"
+    "https://www.netflix.com/watch/81749470"
   ],
   "source": "Netflix Tudum",
   "source_url": "https://www.netflix.com/tudum/top10",
   "global_movies": [
     {
       "rank": 1,
-      "title_en": "Steps",
+      "title_en": "In a Holidaze",
+      "jp_title": "イン・ア・ホリデイズ",
+      "year": null,
+      "genres": [
+        "ロマンス",
+        "コメディ"
+      ],
+      "summary": "ホリデーシーズンの家族旅行で人生最悪の失敗を犯してしまった主人公のメイ。過去をやり直したいと切望した彼女が目を覚ますと、なぜか旅行の初日の朝へとタイムループしていた。同じ週末を何度も繰り返す中で、本当に大切なものや真実の愛に気づいていく心温まるロマンティック・コメディ。",
+      "runtime_minutes": 107,
+      "views_this_week": 15100000,
+      "weeks_in_top10": 1,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABSYse7PA8uV7LdIf8aTEJQv1auIMK2b4JRehW2R4YzWr9-33-RlVSSTGq_jZEy_En424wjLfML6zEprRO5WdfK8WOZXRQk8nS_TY1CYtlDQ.png?r=f55",
+      "netflix_watch_url": "https://www.netflix.com/watch/81901411",
+      "available_in_japan": false,
+      "filmarks_id": null
+    },
+    {
+      "rank": 2,
+      "title_en": "Dr. Seuss' The Grinch",
       "jp_title": "ステップス",
       "year": 2007,
       "genres": [
         "ドラマ"
       ],
       "summary": "変わりゆくロシア社会を舞台に、自分の居場所を探し求める一人の男の姿を描いた人間ドラマ。予期せぬ出会いや日々の葛藤を通して、彼は自己のアイデンティティと向き合い、人生の意味を問い直していく。普遍的なテーマを深く掘り下げた、心揺さぶる物語です。",
-      "runtime_minutes": 107,
-      "views_this_week": 20500000,
-      "weeks_in_top10": 2,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABbNvA_f5A5Iy-GoRoqm0A4gXtRTKihwX8fvm8LGPZIpp-Q6VAGOug0DjpnF6qJ799hwM4fVn5kBYp3j5TaWZc-b99VNrMYMJvjhjkPnEJxs.png?r=c5e",
+      "runtime_minutes": 86,
+      "views_this_week": 9900000,
+      "weeks_in_top10": 18,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABTzSnogVgnAaI2sVhIrAIQO7nGWVC9qgzr45yIFVppCWyWJm56HpOoUBGC9txVJQyL4unmANo1ORGFWPXxXUqLNO0-CLLaE-2AZBrQ67hTg.png?r=71a",
       "netflix_watch_url": "https://www.netflix.com/watch/81212809",
       "available_in_japan": false,
       "filmarks_id": null
     },
     {
-      "rank": 2,
-      "title_en": "Guarding Stars",
-      "jp_title": "ガーディング・スターズ",
-      "year": null,
-      "genres": [
-        "SF",
-        "アクション",
-        "ファンタジー"
-      ],
-      "summary": "遠い銀河の片隅、神秘の力を持つ星々が危機に瀕していた。選ばれし守護者たちは、古の予言に導かれ、星々の輝きを奪おうとする謎の脅威に立ち向かう。宇宙の均衡を保つため、彼らは己の運命と向き合い、壮絶な冒険へと旅立つ。果たして、星々を救うことができるのか。",
-      "runtime_minutes": 110,
-      "views_this_week": 17700000,
-      "weeks_in_top10": 2,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABRzrNVeok5FJWAZ4vmhOReb9SSdEvclHQRPqHCneLsFRuutwXtDiU7xuc002tFjHiCscpFxsofW7YZN3cVQkBO2UJXP3oQzdlq1Q35XF4Oo.png?r=fd0",
-      "netflix_watch_url": "https://www.netflix.com/watch/81749470",
-      "available_in_japan": false,
-      "filmarks_id": null
-    },
-    {
       "rank": 3,
-      "title_en": "The Mosquito Bowl",
+      "title_en": "The Super Mario Galaxy Movie",
       "jp_title": "The Mosquito Bowl",
       "year": null,
       "genres": [
@@ -57,16 +55,54 @@
         "戦争"
       ],
       "summary": "第二次世界大戦中の1944年、太平洋の激戦地へ赴く直前の海兵隊員たちが繰り広げた伝説的なアメリカンフットボールの試合を描くドキュメンタリー。過酷な運命に直面しながらも、スポーツを通じて友情と絆を確かめ合った若い兵士たちの知られざるドラマに迫ります。極限状況の中で彼らが示した人間性と情熱が、観る者の胸を強く打つ感動的な作品です。",
-      "runtime_minutes": 129,
-      "views_this_week": 13700000,
+      "runtime_minutes": 98,
+      "views_this_week": 8700000,
       "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABfITo1muh4WLY9sVFn_PfEFfH5GQBNwyeSoQQJRm8LmyUceJn_6r67sVmJu9tjZeURvT5JO_CGxMNIZF9_Orwgr7hbypgTlEmgWReoWBgAs.png?r=470",
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABY9s47CooaPFZ8OERfMjkAhh1yXX4pg6asJgizqhBhvo2KNAIA5l8LhOdRbRlBBO83olgxhIa56H4E8M6O1or6m2HhLVzKy4gF2P2R1UwOU.png?r=84c",
       "netflix_watch_url": "https://www.netflix.com/watch/81661161",
       "available_in_japan": false,
       "filmarks_id": null
     },
     {
       "rank": 4,
+      "title_en": "Steps",
+      "jp_title": "ガーディング・スターズ",
+      "year": null,
+      "genres": [
+        "SF",
+        "アクション",
+        "ファンタジー"
+      ],
+      "summary": "遠い銀河の片隅、神秘の力を持つ星々が危機に瀕していた。選ばれし守護者たちは、古の予言に導かれ、星々の輝きを奪おうとする謎の脅威に立ち向かう。宇宙の均衡を保つため、彼らは己の運命と向き合い、壮絶な冒険へと旅立つ。果たして、星々を救うことができるのか。",
+      "runtime_minutes": 107,
+      "views_this_week": 8000000,
+      "weeks_in_top10": 3,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABZ4eEj7jiRl5mvRHIgKFrdwB7RaPghfX0nlRB4gw6QnAq1W23qEN37zDgSxs3qSRJ7CgylixrM7XjO-9MtIZydu0iSeYaK6EGe_mdwTn8vY.png?r=c5e",
+      "netflix_watch_url": "https://www.netflix.com/watch/81749470",
+      "available_in_japan": false,
+      "filmarks_id": null
+    },
+    {
+      "rank": 5,
+      "title_en": "The Mosquito Bowl",
+      "jp_title": "ザ・モスキート・ボウル",
+      "year": null,
+      "genres": [
+        "ドキュメンタリー",
+        "スポーツ",
+        "歴史"
+      ],
+      "summary": "第二次世界大戦中の1945年1月に太平洋のガダルカナル島で行われた、海兵隊員によるアメリカンフットボールの試合「モスキート・ボウル」の知られざる真実に迫るドキュメンタリー作品です。名門大学の元スター選手やNFLプレイヤーたちが過酷な戦場の合間に繰り広げた、命がけの試合と彼らの運命を描き出します。スポーツマンシップと戦争の過酷さが交差する、感動的で胸を打つ歴史的エピソードをぜひ目撃してください。",
+      "runtime_minutes": 129,
+      "views_this_week": 7400000,
+      "weeks_in_top10": 2,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABRwOyrB4j_MidJxR8BdpoHJPVNb0X-BnK8Re0OxjE0YyApY5s1MUEXKiys3TaKqVLA8dtjNfQdX4woYI9GPlpkYki9yc15a9_AhBssKxrIU.png?r=470",
+      "netflix_watch_url": "",
+      "available_in_japan": false,
+      "filmarks_id": null
+    },
+    {
+      "rank": 6,
       "title_en": "Spider-Man: Brand New Day",
       "jp_title": "Spider-Man: Brand New Day",
       "year": null,
@@ -75,120 +111,87 @@
         "アドベンチャー",
         "SF"
       ],
-      "summary": "世界中から正体を忘れ去られたピーター・パーカーの、新たな孤独な戦いと運命を描くマーベル・シネマティック・ユニバースの人気作です。過去の経験を胸に秘め、再び街のヒーローとして立ち上がる彼の姿がエモーショナルに映し出されます。予想を超える展開と迫力のアクションが融合した、新たな伝説の幕開けを見逃せません。",
+      "summary": "世界中からその正体を忘れ去られ、孤独の中で新たな戦いに身を投じるピーター・パーカーの姿を描くマーベル・シネマティック・ユニバースの人気作です。過去の記憶を失った過酷な状況下で、彼は愛する人々を守るため、再びヒーローとしての運命と向き合います。予想もつかない新たな脅威と人間ドラマが交錯し、スパイダーマンの歴史を大きく変える衝撃の展開から目が離せません。",
       "runtime_minutes": 145,
-      "views_this_week": 9500000,
-      "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABScYYwums-kSIGmJ7KUtiwSnGnhzmZtutBP2Kc8LFmLsOgPHpI4-C_Kf4GLUy_YOoS7WmHTELhwvgVUoMlF_GPzwxr1x2rVsGHefydzfWrg.png?r=997",
-      "netflix_watch_url": "https://www.netflix.com/watch/81952500",
-      "available_in_japan": false,
-      "filmarks_id": null
-    },
-    {
-      "rank": 5,
-      "title_en": "Dr. Seuss' The Grinch",
-      "jp_title": "ハートランド",
-      "year": null,
-      "genres": [
-        "ミステリー",
-        "スリラー"
-      ],
-      "summary": "アメリカ中西部の広大な自然を舞台に、登場人物たちの人生の営みと、困難に立ち向かう姿を深く描く人間ドラマ。家族の絆、地域社会との繋がり、そして自身のルーツを見つめ直す旅を通じて、観る者の心に静かな感動と温かさを届けるでしょう。普遍的なテーマを丁寧に紡ぎ出す、心に響く物語が展開されます。",
-      "runtime_minutes": 86,
-      "views_this_week": 7000000,
-      "weeks_in_top10": 17,
-      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/yddncag9f9h9moyexcvawn6qq1mc/_.jpg",
-      "netflix_watch_url": "https://www.netflix.com/jp/title/81486332",
-      "available_in_japan": true,
-      "filmarks_id": "131290"
-    },
-    {
-      "rank": 6,
-      "title_en": "All for Christmas",
-      "jp_title": "オール・フォー・クリスマス",
-      "year": null,
-      "genres": [
-        "コメディ",
-        "ロマンス",
-        "ファミリー"
-      ],
-      "summary": "クリスマスを舞台に、家族や愛の大切さを描いた心温まるハートフル・コメディです。予期せぬトラブルや笑いに満ちた出来事を通じて、登場人物たちが本当の幸せを見つけていく姿が丁寧に描かれます。ホリデーシーズンを家族みんなで楽しむのにぴったりの、心に優しく染み入る作品です。",
-      "runtime_minutes": 87,
-      "views_this_week": 4600000,
-      "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABUxqqKWm6-lCUr2UU-5oAvGAcPabzcpb_gs4LMu_DsDO1tMBTbI6cvU3xKjOUAPW0jgbJ6zqaniwHGTILdXENJ5NmBFegRovjP02PguGP50.png?r=683",
+      "views_this_week": 6600000,
+      "weeks_in_top10": 2,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABaawut1CNZpJbOwEgkb-ecO3vS9HxgxPEjU0Kxo2hlL6KwHoLaSafnmrIMUhrMeHWUN1FtDwGZMvUAd-TblaerFUdjqMWSOTmU1J7oxjeM8.png?r=997",
       "netflix_watch_url": "",
       "available_in_japan": false,
       "filmarks_id": null
     },
     {
       "rank": 7,
-      "title_en": "Rob Lowe: The Outsider",
-      "jp_title": "Rob Lowe: The Outsider",
-      "year": null,
+      "title_en": "Guarding Stars",
+      "jp_title": "烈火情仇",
+      "year": 1996,
       "genres": [
-        "ドキュメンタリー"
+        "アクション",
+        "犯罪",
+        "ドラマ"
       ],
-      "summary": "ハリウッドのトップスターとして駆け抜けた若き日々から、人生のどん底を経て再び輝きを取り戻すまでの波乱万丈な軌跡を描いたドキュメンタリー作品です。数々のヒット作に出演し、青春のアイコンとして一世を風靡した彼が、当時の葛藤や成功の裏側に隠された真実を自身の言葉で赤裸々に語ります。華やかな表舞台の裏にあった知られざるドラマを通じて、一人の男の成長と再生を描き出す感動的な人間ドラマが広がります。",
-      "runtime_minutes": 93,
-      "views_this_week": 4200000,
-      "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABZgpa-hah7Obft-s2yAkT7sS3NiTwQCvnPxvNaX3jXWIHIbUDvQTb7uPnBEaiVM79cukbKmuIZvInPNQoOBrZNJfH7CD9MmdxDcp3Rj76sY.png?r=b22",
+      "summary": "香港を舞台に、麻薬組織の壊滅に挑む捜査官たちの命がけの戦いを描いたクライムアクション。アンディ・ラウとラウ・チンワンが主演を務め、正義と裏切りが交錯する過酷な運命の中で、彼らが何を背負い、何を失うのかが描かれる。香港ノワールの傑作として名高い一作。",
+      "runtime_minutes": 110,
+      "views_this_week": 6200000,
+      "weeks_in_top10": 3,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABS_eFoIJ2SVAOAMNhGll1XN8lVRyZPelPFTlUGK9JByhjz2IV0gl-iRs16LU5pxdayzCqa-NOx1MtH93Ar_e-RFWtjBIOutQs845GV_htLY.png?r=fd0",
       "netflix_watch_url": "",
       "available_in_japan": false,
       "filmarks_id": null
     },
     {
       "rank": 8,
-      "title_en": "Heartland",
-      "jp_title": "ハートランド",
-      "year": null,
+      "title_en": "Rio",
+      "jp_title": "ブルー 初めての空へ",
+      "year": 2011,
       "genres": [
-        "ミステリー",
-        "スリラー"
+        "アニメーション",
+        "アドベンチャー",
+        "コメディ"
       ],
-      "summary": "アメリカの田舎町を舞台に、家族の絆や人間関係の再生を描いた心温まるヒューマンドラマです。美しい自然の風景とともに、登場人物たちが抱える葛藤や成長が丁寧に紡ぎ出されます。観る者の心に優しく寄り添う、穏やかで感動的な物語が広がります。",
-      "runtime_minutes": 114,
-      "views_this_week": 4100000,
-      "weeks_in_top10": 3,
-      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/yddncag9f9h9moyexcvawn6qq1mc/_.jpg",
-      "netflix_watch_url": "https://www.netflix.com/jp/title/81486332",
-      "available_in_japan": true,
-      "filmarks_id": "131290"
+      "summary": "飛べないレアな青いインコの主人公が、故郷ブラジルのリオデジャネイロで仲間たちと出会い、大空へ羽ばたくために奮闘する姿を描いたハートフル・アニメーション。個性豊かなキャラクターたちが織りなすコミカルなやり取りや、リオの美しい街並みと情熱的なサンバ音楽が彩る鮮やかな映像世界に引き込まれます。自分の殻を破り、新しい世界へ一歩を踏み出す勇気をもらえる爽快な冒険物語です。",
+      "runtime_minutes": 96,
+      "views_this_week": 5300000,
+      "weeks_in_top10": 2,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABVfEsFTMDWz9Nz-A-VqFynF4CXYHVNaf58b2mMmpDWAPAUO_F4xyUkSTgS_251WGdMb5MwOU60QOKqSh8ZN_GGidypS2mZSUk4TlYupz6Do.png?r=788",
+      "netflix_watch_url": "",
+      "available_in_japan": false,
+      "filmarks_id": null
     },
     {
       "rank": 9,
-      "title_en": "Despicable Me 4",
-      "jp_title": "怪盗グルーのミニオン超変身",
-      "year": 2024,
+      "title_en": "Rio 2",
+      "jp_title": "ブルーハワイを奪還せよ！",
+      "year": 2014,
       "genres": [
-        "アニメ",
-        "ファミリー"
+        "アニメーション",
+        "アドベンチャー",
+        "コメディ"
       ],
-      "summary": "怪盗グルーと妻ルーシー、三姉妹に、キュートな新メンバーのグルーJr.が加わり、家族はますますにぎやかに。しかし、グルーの宿敵マキシム・ル・マールが脱獄したことで、一家は身を隠すため新しい生活を始めることに。さらに、ミニオンたちが“超変身”を遂げて大暴れするなど、シリーズ史上最大のハチャメチャな大冒険が繰り広げられます。",
-      "runtime_minutes": 94,
-      "views_this_week": 2700000,
-      "weeks_in_top10": 13,
-      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/fk6j75wsgpise7h9wy7kv8l1yv60/_.jpg",
-      "netflix_watch_url": "https://www.amazon.co.jp/dp/B0D6VX533G",
-      "available_in_japan": true,
-      "filmarks_id": "114753"
+      "summary": "都会の快適な暮らしからアマゾンの大自然へ！前作で結ばれた青いコンゴウインコのブルーとジュエルが、3羽の子供たちと共にジャングルへと旅立つ大冒険を描きます。人間のようにスマホを使いこなす都会っ子のブルーが、野生の世界で家族を守り、義父との関係に奮闘する姿がコミカルかつハートフルに描かれます。色鮮やかな動物たちによる極上の音楽とダンスも必見のファミリー・エンターテインメントです。",
+      "runtime_minutes": 102,
+      "views_this_week": 5000000,
+      "weeks_in_top10": 1,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABVtzZ5owk0tqc9DpueWPANPsUcm7ucoQJZY-R19Gx0z1A9w_3B-DIGryC0dIkabWryFSwP7ZaNS3OEa36kdPgErgSLzZMROpmDqVJeSLAuU.png?r=31d",
+      "netflix_watch_url": "",
+      "available_in_japan": false,
+      "filmarks_id": null
     },
     {
       "rank": 10,
-      "title_en": "Insidious: Out of the Further",
-      "jp_title": "インシディアス 赤い扉",
-      "year": 2023,
+      "title_en": "Real Steel",
+      "jp_title": "リアル・スティール",
+      "year": 2011,
       "genres": [
-        "ホラー",
-        "ミステリー",
-        "スリラー"
+        "SF",
+        "アクション",
+        "ヒューマンドラマ"
       ],
-      "summary": "ランバート家の恐ろしい悪夢から9年後。大学生となった息子ダルトンを送り出した父親ジョシュだったが、再びあの「赤い扉」の向こうから忍び寄る闇の影に直面することになる。封印されたはずの忌まわしい記憶とトラウマが呼び覚まされ、家族を救うための最後の戦いが始まる。シリーズの原点回帰となる衝撃の完結編。",
-      "runtime_minutes": 106,
-      "views_this_week": 2700000,
-      "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABWxfJvQA-__ym6YxU8BJHMww-t4ZeWLqY-OHIuFiEFOgIK-69bUmAhu_nTW9cy2vqGZ0t8T14BXwONS-ams4iwVvIZNkoRAjuD8AbFdb8Eo.png?r=301",
+      "summary": "人間ではなくロボット同士が闘う格闘技が主流となった近未来。人生のどん底にいる元ボクサーの父親が、疎遠だった息子と共に旧式のアウトローロボットを再起させ、過酷な闘いに挑む姿を描く。親子の絆と熱い逆転劇が胸を打つ感動のエンターテインメント作品。",
+      "runtime_minutes": 127,
+      "views_this_week": 3700000,
+      "weeks_in_top10": 2,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABR1CA8ZHGDpouQHOJEpc7t1MliqnO9JzLw-XcYuGB8zaIiZ8Sbygpu46VQqfyIv6l7U0RB0-VHXoZSlKaZ76UoDkIsLRBsBMZjL3AHPHBOA.png?r=cf2",
       "netflix_watch_url": "",
       "available_in_japan": false,
       "filmarks_id": null
@@ -197,7 +200,25 @@
   "japan_movies": [
     {
       "rank": 1,
-      "title_en": "One Year to Live, Buy a Man",
+      "title_en": "I Don't Know You,",
+      "jp_title": "アイ・ドント・ノウ・ユー",
+      "year": null,
+      "genres": [
+        "スリラー",
+        "ホラー"
+      ],
+      "summary": "ある日突然、恋人のスマートフォンに残された見知らぬメッセージを発見したことから、平穏な日常が崩壊していく恐怖を描いた心理スリラー。誰もが身近に感じる現代のデジタル社会の闇と、身近な人間に対する不信感が巧妙に絡み合う。信じていたはずの相手の正体が見えなくなったとき、主人公が下す決断とは何なのか。",
+      "runtime_minutes": null,
+      "views_this_week": null,
+      "weeks_in_top10": 2,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABfdSnatKvVh-PwVKuj1zGq6ZndAkNRgfymwikbOkOcKzt18rmrEEmyHu8enzqRq2CI1zO5yhlwinw-SMazKA2WE7qk6ahWto0Jx8z6VMMDQ.png?r=23a",
+      "netflix_watch_url": "https://www.netflix.com/watch/81703380",
+      "available_in_japan": true,
+      "filmarks_id": null
+    },
+    {
+      "rank": 2,
+      "title_en": "My Crazy Feminist Girlfriend",
       "jp_title": "ワン・イヤー・トゥ・リヴ バイ・ア・マン",
       "year": null,
       "genres": [
@@ -207,64 +228,44 @@
       "summary": "余命一年を宣告された主人公が、残された時間をどう過ごすかを模索する。そして、彼女が選んだのは「男性を買う」という大胆な選択だった。人生の終焉を前に、彼女が求める真実の愛、あるいは究極の自由とは何なのか。感動と驚きに満ちた、予測不能な物語が幕を開ける。",
       "runtime_minutes": null,
       "views_this_week": null,
-      "weeks_in_top10": 4,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABebkJeb_wc8h2ERfw7E14Y7Kbhgzj286npZv0NW5fi-GpvyhDVx-g2pgv1tPXTE31rqTpVpJAmPQc56inbSOTluK9Je7mRwYP6VNtFLA8Os.png?r=696",
+      "weeks_in_top10": 1,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABSy2RYic8SEIm0rTAISDkpyMsszqcg9HAf0gUOjkfc1E84GHRwlr5Y7DJW0qyT7rizZXC3XBTVaDW5_tmmwWSl_iup2_neWqc9KWrmhUrM0.png?r=5e6",
       "netflix_watch_url": "https://www.netflix.com/watch/81505776",
       "available_in_japan": true,
       "filmarks_id": null
     },
     {
-      "rank": 2,
-      "title_en": "I Am KIRISHIMA",
-      "jp_title": "ステップス",
-      "year": 2007,
-      "genres": [
-        "ドラマ"
-      ],
-      "summary": "変わりゆくロシア社会を舞台に、自分の居場所を探し求める一人の男の姿を描いた人間ドラマ。予期せぬ出会いや日々の葛藤を通して、彼は自己のアイデンティティと向き合い、人生の意味を問い直していく。普遍的なテーマを深く掘り下げた、心揺さぶる物語です。",
-      "runtime_minutes": null,
-      "views_this_week": null,
-      "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABb-BDvEgHsoR1xQHBxOlMTdWDVy4sNmOFmPWweapxGT2dktF_85FYr8vaPiNrboPIpYCxSoPfjY4Dv7nPeDCrw1e_HvP3pcPq_jGin_z5qE.png?r=f20",
-      "netflix_watch_url": "https://www.netflix.com/watch/81212809",
-      "available_in_japan": true,
-      "filmarks_id": null
-    },
-    {
       "rank": 3,
-      "title_en": "The Final Piece",
-      "jp_title": "ガーディング・スターズ",
-      "year": null,
+      "title_en": "The Roundup: No Way Out",
+      "jp_title": "犯罪都市 NO WAY OUT",
+      "year": 2024,
       "genres": [
-        "SF",
         "アクション",
-        "ファンタジー"
+        "クライム"
       ],
-      "summary": "遠い銀河の片隅、神秘の力を持つ星々が危機に瀕していた。選ばれし守護者たちは、古の予言に導かれ、星々の輝きを奪おうとする謎の脅威に立ち向かう。宇宙の均衡を保つため、彼らは己の運命と向き合い、壮絶な冒険へと旅立つ。果たして、星々を救うことができるのか。",
+      "summary": "怪物刑事マ・ソクトが、ソウル広域捜査隊へと異動し新たなチームを結成する。新種薬物事件を追う中で、大量殺人に関与する日本のヤクザと、事件の背後で暗躍する汚職刑事という2つの巨大な悪と対峙することになる。痛快なアクションとマ・ドンソクの圧倒的な魅力が炸裂する、大ヒット犯罪アクションシリーズの第3弾。",
       "runtime_minutes": null,
       "views_this_week": null,
       "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABaNjF1qP7oepOsH1eKfQDirRdhZZRnXmkVZO6jlRQ-q1xOZt7H9mPxDs20Al5I3GSct4oSXccAyBA24gUACNMduC7hsnYvJ-v0Ygo3zo5PA.png?r=dbd",
-      "netflix_watch_url": "https://www.netflix.com/watch/81749470",
+      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/n64uu827wnnkafot1o0m2e98xrdf/_.jpg",
+      "netflix_watch_url": "https://www.netflix.com/jp/title/81714713",
       "available_in_japan": true,
-      "filmarks_id": null
+      "filmarks_id": "109705"
     },
     {
       "rank": 4,
-      "title_en": "Higuma!! The Killer Bear",
-      "jp_title": "The Mosquito Bowl",
+      "title_en": "#Iwilltellyouthetruth",
+      "jp_title": "#Iwilltellyouthetruth",
       "year": null,
       "genres": [
-        "ドキュメンタリー",
-        "スポーツ",
-        "戦争"
+        "ドキュメンタリー"
       ],
-      "summary": "第二次世界大戦中の1944年、太平洋の激戦地へ赴く直前の海兵隊員たちが繰り広げた伝説的なアメリカンフットボールの試合を描くドキュメンタリー。過酷な運命に直面しながらも、スポーツを通じて友情と絆を確かめ合った若い兵士たちの知られざるドラマに迫ります。極限状況の中で彼らが示した人間性と情熱が、観る者の胸を強く打つ感動的な作品です。",
+      "summary": "SNSやインターネットの普及により、誰もが簡単に発信者になれる現代社会の光と影に迫るドキュメンタリー映画です。ネット上の情報や個人の証言を紐解きながら、真実と虚偽の境界線が曖昧になる恐怖や人間の心理を描き出します。私たちが日々目にする情報の裏側に隠された驚きの真実とは一体何なのか、現代を生きるすべての人に強烈な問いを投げかける必見の作品です。",
       "runtime_minutes": null,
       "views_this_week": null,
       "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABRwFzZvXsPIqY1V2qvDwpyYY0US1SiQSFRU6lZMG1ru4VTvbChisTd6Y2cdD8yXEpGwLQg8tzDGfQo_Xrl8K9jwG1iG6C1MCO7yk8SpbBnI.png?r=aec",
-      "netflix_watch_url": "https://www.netflix.com/watch/81661161",
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABa7HJX2AxbqylPHdqJ5GTMR0l4QTcQfdkVQS6ouIagK3jPq2DPy1Y-JspW-78jrCg8OjAUW1lfN_gd4TLnxAWJIiWhbBeVHptjR4iDCvY_o.png?r=23f",
+      "netflix_watch_url": "https://www.netflix.com/search?q=%23Iwilltellyouthetruth",
       "available_in_japan": true,
       "filmarks_id": null
     },
@@ -280,7 +281,7 @@
       "summary": "FBI長官の影で働く“通称・掃除屋”のトラヴィスは、ある日、政府の極秘裏に行われている非人道的な陰謀を知ってしまう。孫娘を人質に取られた彼は、巨大な国家権力にたった一人で立ち向かうことを決意する。リーアム・ニーソンが圧倒的なアクションで魅せる、ノンストップ・サスペンスの傑作。",
       "runtime_minutes": null,
       "views_this_week": null,
-      "weeks_in_top10": 1,
+      "weeks_in_top10": 2,
       "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/2fmdyh085c9vkjyn5feti31xgy0m/_.jpg",
       "netflix_watch_url": "https://www.netflix.com/jp/title/81516127",
       "available_in_japan": true,
@@ -288,95 +289,94 @@
     },
     {
       "rank": 6,
-      "title_en": "I Don't Know You,",
-      "jp_title": "アイ・ドント・ノウ・ユー",
+      "title_en": "One Year to Live, Buy a Man",
+      "jp_title": "One Year to Live, Buy a Man",
       "year": null,
       "genres": [
-        "スリラー",
-        "ホラー"
+        "ドラマ",
+        "コメディ"
       ],
-      "summary": "ある日突然、恋人のスマホに届いた謎の脅迫メッセージをきっかけに、平穏な日常が狂い始めていくサイコスリラー。信じていた相手の知られざる秘密や裏の顔が次々と暴かれ、出口のない恐怖へと引きずり込まれていく。巧妙に張り巡らされた伏線と、最後まで予測不能などんでん返しに息をのむこと間違いなしの必見作。",
+      "summary": "人生の残り時間がわずかとなった主人公が、自らの運命や人間関係に向き合う姿を描いた作品です。限られた時間の中で何を大切にし、どう生きるべきかという普遍的なテーマをユーモアと温かみを持って映し出します。予想外の展開と心温まるメッセージが観る者の心を揺さぶり、人生の大切さを改めて教えてくれる感動のストーリーです。",
       "runtime_minutes": null,
       "views_this_week": null,
-      "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABSgYpsG_z5lpal4Yf7Lwk_EC_dXo6GLRFO1lLQ3ERHrJnse301LP87l9Uvrqd6WRRaPFhij69qIGdvS7zkLBIr2k5C3YZppQOiWdXLbpsdM.png?r=23a",
-      "netflix_watch_url": "https://www.netflix.com/search?q=%E3%82%A2%E3%82%A4%E3%83%BB%E3%83%89%E3%83%B3%E3%83%88%E3%83%BB%E3%83%8E%E3%82%A6%E3%83%BB%E3%83%A6%E3%83%BC",
+      "weeks_in_top10": 5,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABbmg7ltqkSDJuYnuaIAA-xEGdZFEfLD0QIIgj-VcoPWzAr0Gb96-a9oQSrx1RXTELc-AxDJRVkGbi8vT99Io-xJYchb_gXONVP9X-UeEGwQ.png?r=696",
+      "netflix_watch_url": "https://www.netflix.com/search?q=One%20Year%20to%20Live%2C%20Buy%20a%20Man",
       "available_in_japan": true,
       "filmarks_id": null
     },
     {
       "rank": 7,
-      "title_en": "Steps",
-      "jp_title": "ステップス",
-      "year": null,
+      "title_en": "Men of Plastic",
+      "jp_title": "狎鴎亭（アックジョン）スター",
+      "year": 2022,
       "genres": [
-        "ドラマ"
+        "コメディ",
+        "ドラマ",
+        "犯罪"
       ],
-      "summary": "人生の壁に直面した主人公たちが、それぞれの困難を乗り越えて新たな一歩を踏み出していく姿を描いた感涙のヒューマンドラマ。予想外の展開と心温まる人間模様が、観る者の心に深く染み入ります。日常の大切さや家族・友情の絆を改めて実感させてくれる、感動のストーリーです。",
+      "summary": "ソウルの高級地区アックジョンを舞台に、あふれるアイデアと口八丁手八丁で生きる地元住民が、腕利きだが落ち目の整形外科医とタッグを組む痛快エンターテインメント。韓国の美容整形ビジネスの裏側をユーモアたっぷりに描き、一発逆転を狙う男たちの野望と友情を軽快なタッチで映し出す。個性豊かなキャラクターたちが織りなす、テンポの良い会話劇と予測不能な展開から目が離せない話題作。",
       "runtime_minutes": null,
       "views_this_week": null,
       "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABdq7jGTnBJW1I7qUi6NGaqK_7_xrpQbZIRWr5w-cr7weMX3w6WLeUGIUihKxHaW1Ak0SChqwfhFjQKRctmVP1xbVyEP58GFCylryB3o1SGI.png?r=12e",
-      "netflix_watch_url": "https://www.netflix.com/search?q=%E3%82%B9%E3%83%86%E3%83%83%E3%83%97%E3%82%B9",
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABY39ty1WJzSx_Iwd9-8X2vxQaXsDmJbCkwiY4hgnP3GxS4zMEyZ-JsDd2YOppJW7U89L0tiAh4ura5_4GU5_TFW_cB5UiCcmYnZo0qFLuoY.png?r=842",
+      "netflix_watch_url": "https://www.netflix.com/search?q=%E7%8B%8E%E9%B4%8E%E4%BA%AD%EF%BC%88%E3%82%A2%E3%83%83%E3%82%AF%E3%82%B8%E3%83%A7%E3%83%B3%EF%BC%89%E3%82%B9%E3%82%BF%E3%83%BC",
       "available_in_japan": true,
       "filmarks_id": null
     },
     {
       "rank": 8,
-      "title_en": "Guarding Stars",
-      "jp_title": "烈火情仇",
-      "year": 1996,
+      "title_en": "The Final Piece",
+      "jp_title": "ザ・ファイナル・ピース",
+      "year": null,
       "genres": [
-        "アクション",
-        "犯罪",
-        "ドラマ"
+        "ドラマ",
+        "サスペンス"
       ],
-      "summary": "香港を舞台に、麻薬組織の壊滅に挑む捜査官たちの命がけの戦いを描いたクライムアクション。アンディ・ラウとラウ・チンワンが主演を務め、正義と裏切りが交錯する過酷な運命の中で、彼らが何を背負い、何を失うのかが描かれる。香港ノワールの傑作として名高い一作。",
+      "summary": "人生のどん底にいる主人公が、長年行方不明だった父親の遺品から見つけた奇妙なパズルをきっかけに、家族の隠された暗い過去と巨大な陰謀に巻き込まれていく姿を描くサスペンスドラマです。すべてのピースが埋まったとき、驚愕の真実が明らかになります。息もつかせぬ展開の連続に、最後まで目が離せない一作です。",
       "runtime_minutes": null,
       "views_this_week": null,
       "weeks_in_top10": 2,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABSVJ_RaahGHIl3YhxM4OlLorEzEbaGGmNrKabZG9W2JrQN-cRjtsux-Ix58oL0UqR_lLyjuZ8u-zZV-Jji1oYkiIFKE1aDUQGBRH2BkuqUI.png?r=e79",
-      "netflix_watch_url": "https://www.netflix.com/search?q=%E7%83%88%E7%81%AB%E6%83%85%E4%BB%87",
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABYsi3ZdainsGHDd9SQX7ikMhgewok0cb2n2HufXOLaRygXvO2lVsUsqTjZs2-R64bXvui7oLfvSnEWbbnMGYnvGyUftBNq16YmSxvPdivF4.png?r=dbd",
+      "netflix_watch_url": "https://www.netflix.com/search?q=%E3%82%B6%E3%83%BB%E3%83%95%E3%82%A1%E3%82%A4%E3%83%8A%E3%83%AB%E3%83%BB%E3%83%94%E3%83%BC%E3%82%B9",
       "available_in_japan": true,
       "filmarks_id": null
     },
     {
       "rank": 9,
-      "title_en": "Godzilla Minus One",
-      "jp_title": "ゴジラ-1.0",
-      "year": 2023,
+      "title_en": "Stolen Identity Final Hacking Game",
+      "jp_title": "スマホを落としただけなのに ～最終章～ ファイナル ハッキング ゲーム",
+      "year": 2024,
       "genres": [
-        "怪獣",
-        "SF",
-        "ドラマ"
+        "ミステリー"
       ],
-      "summary": "焦土と化した戦後の日本に、突如として現れたゴジラ。無(ゼロ)から負(マイナス)へ、想像を絶する絶望を突きつけられた人々は、抗う術を探し求める。山崎貴監督が描く、かつてないほど恐ろしく、そしてドラマティックなゴジラの姿に、日本中、そして世界が熱狂した。",
-      "runtime_minutes": null,
-      "views_this_week": null,
-      "weeks_in_top10": 6,
-      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/svuig4uev9335s8hyd7vhsnibcbr/_.jpg",
-      "netflix_watch_url": "https://www.netflix.com/jp/title/81767635",
-      "available_in_japan": true,
-      "filmarks_id": "106496"
-    },
-    {
-      "rank": 10,
-      "title_en": "The Mosquito Bowl",
-      "jp_title": "ザ・モスキート・ボウル",
-      "year": null,
-      "genres": [
-        "ドキュメンタリー",
-        "スポーツ",
-        "歴史"
-      ],
-      "summary": "第二次世界大戦中の1945年1月に太平洋のガダルカナル島で行われた、海兵隊員によるアメリカンフットボールの試合「モスキート・ボウル」の知られざる真実に迫るドキュメンタリー作品です。名門大学の元スター選手やNFLプレイヤーたちが過酷な戦場の合間に繰り広げた、命がけの試合と彼らの運命を描き出します。スポーツマンシップと戦争の過酷さが交差する、感動的で胸を打つ歴史的エピソードをぜひ目撃してください。",
+      "summary": "志賀安雄による大ヒットミステリー小説を原作とした映画化シリーズの最終章。日本中を震撼させた連続殺人鬼から再び突きつけられた、巧妙なデスゲームに立ち向かう主人公の姿を描く。人間の心の闇と、現代社会に潜むデジタル社会の恐怖が生々しく迫る、最後まで目が離せないノンストップ・サスペンスです。",
       "runtime_minutes": null,
       "views_this_week": null,
       "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/NQMscAviTbcSthK7LRWw8ctgi78/AAAABZddhPA3_jVVkReFzxdk4dM12XGequgaYKDgNtvzR_jdGhC3CK_wh5buTgwFDCGYACLXOSomDHXalwcL-rUmgD2HRCcHdry-Q3a85rJ-cMg.png?r=500",
-      "netflix_watch_url": "https://www.netflix.com/search?q=%E3%82%B6%E3%83%BB%E3%83%A2%E3%82%B9%E3%82%AD%E3%83%BC%E3%83%88%E3%83%BB%E3%83%9C%E3%82%A6%E3%83%AB",
+      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/bwjt1bmhy4peqhex8ifog9so81pg/_.jpg",
+      "netflix_watch_url": "https://www.netflix.com/jp/title/83233430",
       "available_in_japan": true,
-      "filmarks_id": null
+      "filmarks_id": "113806"
+    },
+    {
+      "rank": 10,
+      "title_en": "Badboys -the Movie-",
+      "jp_title": "BADBOYS -THE MOVIE-",
+      "year": 2025,
+      "genres": [
+        "アクション",
+        "コメディ",
+        "犯罪"
+      ],
+      "summary": "マイアミを舞台に、対照的な性格の2人の刑事マイクとマーカスがコンビを組み、巨大な麻薬密売組織に挑むアクション大作です。ひょんなことから身元を隠すためにお互いの役割を入れ替える羽目になり、数々のドタバタ劇と過激な銃撃戦が繰り広げられます。ウィル・スミスとマーティン・ローレンスの絶妙な掛け合いと、息をつかせぬ派手な演出が最後まで観る者を釘付けにします。",
+      "runtime_minutes": null,
+      "views_this_week": null,
+      "weeks_in_top10": 1,
+      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/pp76y14zt0revkbnutktamomz7sz/_.jpg",
+      "netflix_watch_url": "https://www.netflix.com/jp/title/83300923",
+      "available_in_japan": true,
+      "filmarks_id": "120475"
     }
   ]
 }
