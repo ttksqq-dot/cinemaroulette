@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T09:33:16.534313+00:00",
+  "updated_at": "2026-12-16T09:59:34.648849+00:00",
   "source": "Filmarks",
   "cycle_phase_today": 2,
   "services": {
@@ -27289,19 +27289,6 @@
         "watch_url": "https://www.netflix.com/jp/title/80017528"
       },
       {
-        "id": "78031",
-        "title": "ブレイキング・イン",
-        "url": "https://filmarks.com/movies/78031",
-        "thumb": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/dama9650hai24i1yg7n6xn81tt8b/_.jpg",
-        "year": null,
-        "platform": "netflix",
-        "genres": [
-          "アクション"
-        ],
-        "synopsis": "疎遠だった実業家の父が事故で亡くなり、遺産整理のために2人の子供と共に湖畔の邸宅へと向かったショーン。だが、邸宅には父親の隠し財産を狙う4人の強盗がおり、ショーンは厳戒なハイテクセキュリテ",
-        "watch_url": "https://www.netflix.com/jp/title/80237992"
-      },
-      {
         "id": "52538",
         "title": "ファニー・ピープル／素敵な人生の終り方",
         "url": "https://filmarks.com/movies/52538",
@@ -27313,6 +27300,19 @@
         ],
         "synopsis": "",
         "watch_url": "https://www.netflix.com/jp/title/70108781"
+      },
+      {
+        "id": "78031",
+        "title": "ブレイキング・イン",
+        "url": "https://filmarks.com/movies/78031",
+        "thumb": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/dama9650hai24i1yg7n6xn81tt8b/_.jpg",
+        "year": null,
+        "platform": "netflix",
+        "genres": [
+          "アクション"
+        ],
+        "synopsis": "疎遠だった実業家の父が事故で亡くなり、遺産整理のために2人の子供と共に湖畔の邸宅へと向かったショーン。だが、邸宅には父親の隠し財産を狙う4人の強盗がおり、ショーンは厳戒なハイテクセキュリテ",
+        "watch_url": "https://www.netflix.com/jp/title/80237992"
       },
       {
         "id": "98534",
@@ -37569,6 +37569,21 @@
         "watch_url": "https://www.netflix.com/jp/title/81611670"
       },
       {
+        "id": "125461",
+        "title": "マンゴー",
+        "url": "https://filmarks.com/movies/125461",
+        "thumb": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/pwj1no8caluh9c149yj8iamyo37z/_.jpg",
+        "year": null,
+        "platform": "netflix",
+        "genres": [
+          "ドラマ",
+          "恋愛",
+          "コメディ"
+        ],
+        "synopsis": "夢を抱くホテル支配人が、気乗りしない娘を連れてマラガへと旅に出る。そしてのどかなマンゴー農園で過ごすうちに、母と娘はそれぞれ本当に求めていたものを見つけていく。\nNetflix映画『マンゴ",
+        "watch_url": "https://www.netflix.com/jp/title/81772077"
+      },
+      {
         "id": "126779",
         "title": "クイーン・オブ・チェス",
         "url": "https://filmarks.com/movies/126779",
@@ -37608,21 +37623,6 @@
         ],
         "synopsis": "殺傷能力を持つ超兵器を武器商人が解き放つのを阻止するため、一流狙撃手ブランドン･ベケットとゼロはコスタベルデへ派遣された。無慈悲な私兵団と戦う精鋭兵士のグループを率いるのだ。ベケットは、若",
         "watch_url": "https://www.netflix.com/jp/title/82027214"
-      },
-      {
-        "id": "125461",
-        "title": "マンゴー",
-        "url": "https://filmarks.com/movies/125461",
-        "thumb": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/pwj1no8caluh9c149yj8iamyo37z/_.jpg",
-        "year": null,
-        "platform": "netflix",
-        "genres": [
-          "ドラマ",
-          "恋愛",
-          "コメディ"
-        ],
-        "synopsis": "夢を抱くホテル支配人が、気乗りしない娘を連れてマラガへと旅に出る。そしてのどかなマンゴー農園で過ごすうちに、母と娘はそれぞれ本当に求めていたものを見つけていく。\nNetflix映画『マンゴ",
-        "watch_url": "https://www.netflix.com/jp/title/81772077"
       },
       {
         "id": "85086",
@@ -38525,6 +38525,19 @@
         "watch_url": "https://www.netflix.com/jp/title/81270289"
       },
       {
+        "id": "115934",
+        "title": "フレンチ・ガール",
+        "url": "https://filmarks.com/movies/115934",
+        "thumb": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/3cz6f2mszy3bur9eje73u67c46ra/_.jpg",
+        "year": null,
+        "platform": "netflix",
+        "genres": [
+          "コメディ"
+        ],
+        "synopsis": "ザック･ブラフ演じるロマンチストの主人公はプロポーズを計画していたが、彼女が元カレである有名シェフからケベックでの仕事を依頼されたため、計画は大混乱に陥る。彼女を追って故郷へと向かい、フラ",
+        "watch_url": "https://www.netflix.com/jp/title/81770322"
+      },
+      {
         "id": "122601",
         "title": "イギリスとブリッツ",
         "url": "https://filmarks.com/movies/122601",
@@ -38560,19 +38573,6 @@
         "genres": [],
         "synopsis": "「アザー・ワン: ボブ・ウェアの数奇な物語」は、カリフォルニア州パロ・アルトでの少年時代から、伝説のバンド”グレイトフル・デッド”のメンバーとして成功を収めるまでの足跡を追うドキュメンタリ",
         "watch_url": "https://www.netflix.com/jp/title/80011852"
-      },
-      {
-        "id": "115934",
-        "title": "フレンチ・ガール",
-        "url": "https://filmarks.com/movies/115934",
-        "thumb": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/3cz6f2mszy3bur9eje73u67c46ra/_.jpg",
-        "year": null,
-        "platform": "netflix",
-        "genres": [
-          "コメディ"
-        ],
-        "synopsis": "ザック･ブラフ演じるロマンチストの主人公はプロポーズを計画していたが、彼女が元カレである有名シェフからケベックでの仕事を依頼されたため、計画は大混乱に陥る。彼女を追って故郷へと向かい、フラ",
-        "watch_url": "https://www.netflix.com/jp/title/81770322"
       },
       {
         "id": "112310",
@@ -38784,6 +38784,19 @@
         "watch_url": "https://www.netflix.com/jp/title/81620086"
       },
       {
+        "id": "115249",
+        "title": "ドリーム・ガール／ママにはないしょの夏休み",
+        "url": "https://filmarks.com/movies/115249",
+        "thumb": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/a2bu5fvfi78hzf5ihyvlcfd69g60/_.jpg",
+        "year": null,
+        "platform": "netflix",
+        "genres": [
+          "コメディ"
+        ],
+        "synopsis": "17歳のタニアは母親が手配した差別的で気難しいベビーシッターが突然死亡してしまったため、夏の間、妹と弟のために年齢を偽りアパレル会社に就職する。",
+        "watch_url": "https://www.netflix.com/jp/title/81940856"
+      },
+      {
         "id": "100063",
         "title": "Angèle／アンジェル",
         "url": "https://filmarks.com/movies/100063",
@@ -38811,19 +38824,6 @@
         ],
         "synopsis": "史上最高のチェスプレイヤーと広く認められたマグヌス・カールセンに、オンラインチェス急成長の中で現れた期待の新星ハンズ・ニーマンが挑む。ニーマンの躍進は、2022年のシンクフィールド・カップ",
         "watch_url": "https://www.netflix.com/jp/title/81582391"
-      },
-      {
-        "id": "115249",
-        "title": "ドリーム・ガール／ママにはないしょの夏休み",
-        "url": "https://filmarks.com/movies/115249",
-        "thumb": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/a2bu5fvfi78hzf5ihyvlcfd69g60/_.jpg",
-        "year": null,
-        "platform": "netflix",
-        "genres": [
-          "コメディ"
-        ],
-        "synopsis": "17歳のタニアは母親が手配した差別的で気難しいベビーシッターが突然死亡してしまったため、夏の間、妹と弟のために年齢を偽りアパレル会社に就職する。",
-        "watch_url": "https://www.netflix.com/jp/title/81940856"
       },
       {
         "id": "117026",
