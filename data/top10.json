@@ -1,20 +1,53 @@
 {
-  "updated_at": "2026-12-23T15:48:11+09:00",
+  "updated_at": "2026-12-30T16:33:05+09:00",
   "week_label": [
-    "https://www.netflix.com/watch/81481306",
+    "https://www.netflix.com/watch/82054606",
     "https://www.netflix.com/watch/82087625",
+    "https://www.netflix.com/watch/81481306",
     "https://www.netflix.com/watch/81770985",
-    "https://www.netflix.com/watch/82068175",
-    "https://www.netflix.com/watch/81901411",
-    "https://www.netflix.com/watch/81212809",
-    "https://www.netflix.com/watch/81749470"
+    "https://www.netflix.com/watch/80199682"
   ],
   "source": "Netflix Tudum",
   "source_url": "https://www.netflix.com/tudum/top10",
   "global_movies": [
     {
       "rank": 1,
-      "title_en": "Bad Day",
+      "title_en": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "jp_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "year": null,
+      "genres": [
+        "ドラマ",
+        "コメディ"
+      ],
+      "summary": "タランティーノ監督の傑作『ワンス・アポン・ア・タイム・イン・ハリウッド』に登場したスタントマン、クリフ・ブースを主人公にしたスピンオフ企画です。ブラッド・ピット演ズ魅力的なキャラクターが再びスクリーンでどのような騒動を巻き起こすのか、映画ファンの期待が高まる話題作です。まだ日本では正式な劇場公開情報やソフト化は発表されていませんが、今後の動向から目が離せない注目の作品となっています。",
+      "runtime_minutes": 146,
+      "views_this_week": 20900000,
+      "weeks_in_top10": 1,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABdpfDhsPnFw5bfkL7sKt9VR3uJ8ESTfCkcWyi33UaOMYHIPkAIzLtqRuQ1NY5oAcjShLoOcZGlHa5rSN1XSoOzndUA-THX_snpWi1mibmFs.png?r=5a4",
+      "netflix_watch_url": "https://www.netflix.com/watch/82054606",
+      "available_in_japan": false,
+      "filmarks_id": null
+    },
+    {
+      "rank": 2,
+      "title_en": "Dr. Seuss' The Grinch",
+      "jp_title": "Give Me Some Sugah",
+      "year": null,
+      "genres": [
+        "ドキュメンタリー"
+      ],
+      "summary": "ヒップホップ界における女性アーティストの歴史と、音楽業界内で彼女たちが直面してきた闘いや自己表現の変遷を多角的に捉えたドキュメンタリー作品です。独自のスタイルと圧倒的な才能でシーンを切り拓いてきたパイオニアたちの生々しい証言や、貴重なアーカイブ映像を通じて音楽の裏側に迫ります。文化的なインパクトと彼女たちの生き様に深く引き込まれる一本です。",
+      "runtime_minutes": 86,
+      "views_this_week": 20700000,
+      "weeks_in_top10": 21,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABTzSnogVgnAaI2sVhIrAIQO7nGWVC9qgzr45yIFVppCWyWJm56HpOoUBGC9txVJQyL4unmANo1ORGFWPXxXUqLNO0-CLLaE-2AZBrQ67hTg.png?r=71a",
+      "netflix_watch_url": "https://www.netflix.com/watch/82087625",
+      "available_in_japan": false,
+      "filmarks_id": null
+    },
+    {
+      "rank": 3,
+      "title_en": "Give Me Some Sugah",
       "jp_title": "バッド・デイ",
       "year": null,
       "genres": [
@@ -22,8 +55,8 @@
         "アクション"
       ],
       "summary": "人生の歯車が狂い始めた主人公が、次々と降りかかる災難や思わぬトラブルに翻弄される姿を描いたサスペンスドラマです。思いがけない偶然が連鎖し、平穏だった日常が崩壊していく緊迫感あふ展開が続きます。果たして主人公はこの最悪な一日の連鎖から抜け出すことができるのか、息もつかせぬストーリー展開に引き込まれます。",
-      "runtime_minutes": 103,
-      "views_this_week": 24300000,
+      "runtime_minutes": 99,
+      "views_this_week": 19900000,
       "weeks_in_top10": 2,
       "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/ykknlvjxc9d7spvlvv0i4ds1ambw/_.jpg",
       "netflix_watch_url": "https://www.netflix.com/jp/title/81481306",
@@ -31,161 +64,126 @@
       "filmarks_id": "131644"
     },
     {
-      "rank": 2,
-      "title_en": "Give Me Some Sugah",
-      "jp_title": "Give Me Some Sugah",
-      "year": null,
-      "genres": [
-        "ドキュメンタリー"
-      ],
-      "summary": "ヒップホップ界における女性アーティストの歴史と、音楽業界内で彼女たちが直面してきた闘いや自己表現の変遷を多角的に捉えたドキュメンタリー作品です。独自のスタイルと圧倒的な才能でシーンを切り拓いてきたパイオニアたちの生々しい証言や、貴重なアーカイブ映像を通じて音楽の裏側に迫ります。文化的なインパクトと彼女たちの生き様に深く引き込まれる一本です。",
-      "runtime_minutes": 99,
-      "views_this_week": 21200000,
-      "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABa62jCK6NC4kHOQFNCCq7RWueu547ebbRQlbao-ogVQizuV7Mcgn4JiHMlnS7rnHJCRTBxGiHFp2gK6xJrgy6vnpzs1S7_i3QMj3AQdj6_I.png?r=bd8",
-      "netflix_watch_url": "https://www.netflix.com/watch/82087625",
-      "available_in_japan": false,
-      "filmarks_id": null
-    },
-    {
-      "rank": 3,
-      "title_en": "Dr. Seuss' The Grinch",
+      "rank": 4,
+      "title_en": "Ray Gunn",
       "jp_title": "グリンチ",
-      "year": 2001,
+      "year": 2018,
       "genres": [
-        "コメディ"
+        "アニメ"
       ],
       "summary": "クリスマスを極端に嫌うひねくれ者のグリンチが、村中が大好きなクリスマスを盗み出そうと企む心温まる大ヒットアニメーション映画です。相棒の犬マックスと共に繰り出す無謀な計画の裏で、少女シンディ・ルーとの出会いをきっかけに彼の心が少しずつ変化していきます。イルミネーション・エンターテインメントが贈る、笑いと感動に満ちたホリデーシーズンの決定版です。",
-      "runtime_minutes": 86,
-      "views_this_week": 17500000,
-      "weeks_in_top10": 20,
-      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/biekw9t9dxg4h386hppa45fdjmot/_.jpg",
-      "netflix_watch_url": "https://www.netflix.com/jp/title/60000901",
+      "runtime_minutes": 122,
+      "views_this_week": 11000000,
+      "weeks_in_top10": 2,
+      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/kp0hteg0y9zvz8pl5t6sjdwbjdfb/_.jpg",
+      "netflix_watch_url": "https://www.netflix.com/jp/title/80996790",
       "available_in_japan": true,
-      "filmarks_id": "9718"
-    },
-    {
-      "rank": 4,
-      "title_en": "A Deadly Affair: The Pamela Smart Story",
-      "jp_title": "パメラ・スマート事件／愛欲の殺人",
-      "year": 1992,
-      "genres": [
-        "サスペンス",
-        "ドラマ",
-        "犯罪"
-      ],
-      "summary": "高校のメディア助手が女子高生たちをそそのかして夫を殺害させた、実際の衝撃的な事件を映画化。教師という表の顔と、若い愛人を操る冷酷な裏の顔を持つ美しき悪女の狂気を描く。真実の愛か、それとも計り知れない欲望の罠か。人間の心の闇を生々しく浮き彫りにする、緊迫のサスペンスドラマです。",
-      "runtime_minutes": 86,
-      "views_this_week": 8300000,
-      "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABbAncW9qSBBPiwUt_aP18P0S77EbM5_RCNEWmSkPNT3vP4clpAF1hTZhMRfI2pA8WU87qmAzMQ-2ZxfdnMnh8Pj8Q4aF4IXf4qkNyfmtK-g.png?r=65c",
-      "netflix_watch_url": "https://www.netflix.com/watch/82068175",
-      "available_in_japan": false,
-      "filmarks_id": null
+      "filmarks_id": "77503"
     },
     {
       "rank": 5,
-      "title_en": "Ray Gunn",
-      "jp_title": "イン・ア・ホリデイズ",
+      "title_en": "Bad Day",
+      "jp_title": "バッド・デイ",
       "year": null,
       "genres": [
-        "ロマンス",
-        "コメディ"
+        "コメディ",
+        "アクション"
       ],
-      "summary": "ホリデーシーズンの家族旅行で人生最悪の失敗を犯してしまった主人公のメイ。過去をやり直したいと切望した彼女が目を覚ますと、なぜか旅行の初日の朝へとタイムループしていた。同じ週末を何度も繰り返す中で、本当に大切なものや真実の愛に気づいていく心温まるロマンティック・コメディ。",
-      "runtime_minutes": 122,
-      "views_this_week": 4900000,
-      "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABUjdChrmQkGMKIsTo4QJq40IKhDUs7JzNZ7k2WL2zyObyjXs4wSmrvV6b7HajF8RQLtb7dlg9RAc5SEIxNkUnJdWS6YWtrziH875ztFH7v4.png?r=7b3",
-      "netflix_watch_url": "https://www.netflix.com/watch/81901411",
-      "available_in_japan": false,
-      "filmarks_id": null
+      "summary": "人生の歯車が狂い始めた主人公が、次々と降りかかる災難や不条理な試練に翻弄される姿を描いたサスペンスドラマです。思いがけないトラブルから極限状態へと追い込まれていく主人公の心理描写が、観る者に強い緊張感を与えます。果たして彼はこの最悪の一日を乗り越えることができるのか、結末から目が離せない一作です。",
+      "runtime_minutes": 103,
+      "views_this_week": 9600000,
+      "weeks_in_top10": 3,
+      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/ykknlvjxc9d7spvlvv0i4ds1ambw/_.jpg",
+      "netflix_watch_url": "https://www.netflix.com/jp/title/81481306",
+      "available_in_japan": true,
+      "filmarks_id": "131644"
     },
     {
       "rank": 6,
-      "title_en": "Another Disaster Holiday",
-      "jp_title": "ステップス",
-      "year": 2007,
+      "title_en": "How the Grinch Stole Christmas",
+      "jp_title": "グリンチ",
+      "year": 2018,
       "genres": [
-        "ドラマ"
+        "アニメ"
       ],
-      "summary": "変わりゆくロシア社会を舞台に、自分の居場所を探し求める一人の男の姿を描いた人間ドラマ。予期せぬ出会いや日々の葛藤を通して、彼は自己のアイデンティティと向き合い、人生の意味を問い直していく。普遍的なテーマを深く掘り下げた、心揺さぶる物語です。",
-      "runtime_minutes": 92,
-      "views_this_week": 4800000,
-      "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABd5DhupoeUh_zrPaZwQq8ZfAwIdt2jmgUPN0OI1sX8r_kfDTpvfPfO_U2usVbXgZ5HksVKK0sCGl-WD97eMJqmqkjCjRjmGXB9o3OsEtsRk.png?r=00a",
-      "netflix_watch_url": "https://www.netflix.com/watch/81212809",
-      "available_in_japan": false,
-      "filmarks_id": null
+      "summary": "フーヴィル村の近くに住む、クリスマスが大嫌いな緑色のひねくれ者、グリンチ。彼は村人たちの賑やかなクリスマスを台無しにしようと、様々な悪事を企てる。果たしてグリンチはクリスマスの精神を理解し、その凍りついた心を溶かすことができるのか。ジム・キャリーが特殊メイクで熱演する、心温まるファンタジーコメディです。",
+      "runtime_minutes": 104,
+      "views_this_week": 5000000,
+      "weeks_in_top10": 11,
+      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/kp0hteg0y9zvz8pl5t6sjdwbjdfb/_.jpg",
+      "netflix_watch_url": "https://www.netflix.com/jp/title/80996790",
+      "available_in_japan": true,
+      "filmarks_id": "77503"
     },
     {
       "rank": 7,
-      "title_en": "In a Holidaze",
-      "jp_title": "ガーディング・スターズ",
+      "title_en": "A Deadly Affair: The Pamela Smart Story",
+      "jp_title": "パメラ・スマート事件/愛欲の罠",
       "year": null,
       "genres": [
-        "SF",
-        "アクション",
-        "ファンタジー"
+        "サスペンス",
+        "犯罪",
+        "ドラマ"
       ],
-      "summary": "遠い銀河の片隅、神秘の力を持つ星々が危機に瀕していた。選ばれし守護者たちは、古の予言に導かれ、星々の輝きを奪おうとする謎の脅威に立ち向かう。宇宙の均衡を保つため、彼らは己の運命と向き合い、壮絶な冒険へと旅立つ。果たして、星々を救うことができるのか。",
-      "runtime_minutes": 107,
-      "views_this_week": 4700000,
-      "weeks_in_top10": 3,
-      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABSYse7PA8uV7LdIf8aTEJQv1auIMK2b4JRehW2R4YzWr9-33-RlVSSTGq_jZEy_En424wjLfML6zEprRO5WdfK8WOZXRQk8nS_TY1CYtlDQ.png?r=f55",
-      "netflix_watch_url": "https://www.netflix.com/watch/81749470",
+      "summary": "実在の凄惨な殺人事件をベースに、若き女性教師が仕掛けた衝撃的な陰謀を描くサスペンスドラマです。高校教師であるパメラと愛人の男子生徒が企てた夫殺害計画の真相と、その狂気に満ちた愛の結末をリアルに暴き出します。人間の暗い欲望と罪深さをスリリングに描き出した、緊迫感あふれる心理サスペンスの傑作です。",
+      "runtime_minutes": 86,
+      "views_this_week": 4900000,
+      "weeks_in_top10": 2,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABbAncW9qSBBPiwUt_aP18P0S77EbM5_RCNEWmSkPNT3vP4clpAF1hTZhMRfI2pA8WU87qmAzMQ-2ZxfdnMnh8Pj8Q4aF4IXf4qkNyfmtK-g.png?r=65c",
+      "netflix_watch_url": "",
       "available_in_japan": false,
       "filmarks_id": null
     },
     {
       "rank": 8,
-      "title_en": "Steps",
-      "jp_title": "ステップス",
-      "year": null,
+      "title_en": "Superman",
+      "jp_title": "スーパーマン",
+      "year": 2025,
       "genres": [
-        "ドラマ"
+        "アクション"
       ],
-      "summary": "人生の壁に直面した主人公たちが、それぞれの困難を乗り越えて新たな一歩を踏み出していく姿を描いた感涙のヒューマンドラマ。予想外の展開と心温まる人間模様が、観る者の心に深く染み入ります。日常の大切さや家族・友情の絆を改めて実感させてくれる、感動のストーリーです。",
-      "runtime_minutes": 107,
-      "views_this_week": 4100000,
-      "weeks_in_top10": 5,
-      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABZ4eEj7jiRl5mvRHIgKFrdwB7RaPghfX0nlRB4gw6QnAq1W23qEN37zDgSxs3qSRJ7CgylixrM7XjO-9MtIZydu0iSeYaK6EGe_mdwTn8vY.png?r=c5e",
-      "netflix_watch_url": "",
-      "available_in_japan": false,
-      "filmarks_id": null
+      "summary": "滅亡寸前の惑星クリプトンから地球へと送り出された赤子は、心優しい夫婦に育てられ、やがて圧倒的な超能力を持つ青年へと成長する。日常では新聞社の冴えない記者として振る舞う彼だが、危機が訪れると人類の守護者として大空へと飛び立つ。アメコミ映画の金字塔であり、今なお色褪せないヒーロー映画の原点です。",
+      "runtime_minutes": 129,
+      "views_this_week": 4900000,
+      "weeks_in_top10": 1,
+      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/d8c4rtgivpflxyw2ppppw8esqgf3/_.jpg",
+      "netflix_watch_url": "https://www.amazon.co.jp/dp/B0F4VLJHZK",
+      "available_in_japan": true,
+      "filmarks_id": "110845"
     },
     {
       "rank": 9,
-      "title_en": "Gifted",
-      "jp_title": "ギフテッド",
-      "year": 2017,
+      "title_en": "The Christmas Chronicles",
+      "jp_title": "クリスマス・クロニクル",
+      "year": 2018,
       "genres": [
-        "ドラマ"
+        "コメディ",
+        "アドベンチャー・冒険",
+        "ファミリー"
       ],
-      "summary": "亡き姉の忘れ形見である天才的な才能を持つ少女メアリーを育てる独身男のフランク。平穏に暮らしていた二人の前に、メアリーの才能を利用しようとする祖母が現れ、親権争いが勃発する。血の繋がりか、それとも本当の幸せか。家族のあり方を問う心温まるヒューマンドラマ。",
-      "runtime_minutes": 102,
-      "views_this_week": 3900000,
-      "weeks_in_top10": 4,
-      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABbUerruvquy6K0Lp-T-Zv_7aUwk7RydUU8zuoZCr2y67xNUjb0smqpsPuxGLMuN-rr481eZud9ClHpEXzCgzg67hRb8qN-AMoH7iEJYEbZk.png?r=729",
-      "netflix_watch_url": "",
-      "available_in_japan": false,
-      "filmarks_id": null
+      "summary": "サンタクロースの姿をカメラに収めようと企んだ兄妹が、偶然にも彼のソリに乗り込んでしまったことから始まる大冒険を描くファンタジー・アドベンチャー。クリスマスイブの夜、事故でソリとトナカイを失ってしまったサンタと共に、世界中の子どもたちへプレゼントを届けるため奮闘する。果たして、彼らは無事にクリスマスを救うことができるのだろうか。",
+      "runtime_minutes": 105,
+      "views_this_week": 4800000,
+      "weeks_in_top10": 10,
+      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/vy37t5dnsg61p3pqlgj19na44uvt/_.jpg",
+      "netflix_watch_url": "https://www.netflix.com/jp/title/80199682",
+      "available_in_japan": true,
+      "filmarks_id": "81209"
     },
     {
       "rank": 10,
-      "title_en": "Guarding Stars",
-      "jp_title": "烈火情仇",
-      "year": 1996,
+      "title_en": "One Last Shot",
+      "jp_title": "ワン・ラスト・ショット",
+      "year": null,
       "genres": [
         "アクション",
-        "犯罪",
         "ドラマ"
       ],
-      "summary": "香港を舞台に、麻薬組織の壊滅に挑む捜査官たちの命がけの戦いを描いたクライムアクション。アンディ・ラウとラウ・チンワンが主演を務め、正義と裏切りが交錯する過酷な運命の中で、彼らが何を背負い、何を失うのかが描かれる。香港ノワールの傑作として名高い一作。",
-      "runtime_minutes": 110,
-      "views_this_week": 3800000,
-      "weeks_in_top10": 5,
-      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABS_eFoIJ2SVAOAMNhGll1XN8lVRyZPelPFTlUGK9JByhjz2IV0gl-iRs16LU5pxdayzCqa-NOx1MtH93Ar_e-RFWtjBIOutQs845GV_htLY.png?r=fd0",
+      "summary": "人生の崖っぷちに立たされた主人公が、すべてを懸けて最後の勝負に挑む姿を描いた緊迫のドラマです。予測不能な展開と人間ドラマが織りなす重厚なストーリーは、観る者の心を深く揺さぶります。果たして、彼が最後に掴み取る未来とは何なのか、最後まで目が離せない作品です。",
+      "runtime_minutes": 98,
+      "views_this_week": 4200000,
+      "weeks_in_top10": 1,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABcz48fuqBKK-t_uTJKknDMm-4BDRQz9lyKaYsEmHq_e2h7G7N_ve-wXPepyHYQmlJy-D_TpFZJPbYZtX7FD7h_R2SH4r4ZrVxJ83uxOqT2E.png?r=d92",
       "netflix_watch_url": "",
       "available_in_japan": false,
       "filmarks_id": null
@@ -195,166 +193,93 @@
     {
       "rank": 1,
       "title_en": "AnyMart",
-      "jp_title": "アイ・ドント・ノウ・ユー",
+      "jp_title": "AnyMart",
       "year": null,
       "genres": [
-        "スリラー",
-        "ホラー"
+        "ドキュメンタリー"
       ],
-      "summary": "ある日突然、恋人のスマートフォンに残された見知らぬメッセージを発見したことから、平穏な日常が崩壊していく恐怖を描いた心理スリラー。誰もが身近に感じる現代のデジタル社会の闇と、身近な人間に対する不信感が巧妙に絡み合う。信じていたはずの相手の正体が見えなくなったとき、主人公が下す決断とは何なのか。",
+      "summary": "現代社会におけるショッピングや小売業の変革に焦点を当てたドキュメンタリー映画です。私たちの日常生活に深く根ざした買い物という行為の裏側と、テクノロジーの進化がもたらす未来の消費体験を描き出します。身近なテーマから現代の経済構造を浮き彫りにする、知的好奇心を刺激する作品です。",
       "runtime_minutes": null,
       "views_this_week": null,
-      "weeks_in_top10": 1,
+      "weeks_in_top10": 2,
       "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABTC7EAv_OYj0U9UVkwFijGSnDhrFhAexXeGg_uiGHucD6YvzrD_GkOIiUnjmSR0bHAsD3ScaJFv_2jGMA_T1_PIF2tcDjvt6kNV-ojKddVc.png?r=bb1",
-      "netflix_watch_url": "https://www.netflix.com/watch/81703380",
+      "netflix_watch_url": "https://www.netflix.com/watch/83074115",
       "available_in_japan": true,
       "filmarks_id": null
     },
     {
       "rank": 2,
-      "title_en": "My Crazy Feminist Girlfriend",
-      "jp_title": "バッド・デイ",
+      "title_en": "Mission: Cross 2",
+      "jp_title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
       "year": null,
       "genres": [
-        "コメディ",
-        "アクション"
+        "ドラマ",
+        "コメディ"
       ],
-      "summary": "人生の歯車が狂い始めた主人公が、次々と降りかかる災難や思わぬトラブルに翻弄される姿を描いたサスペンスドラマです。思いがけない偶然が連鎖し、平穏だった日常が崩壊していく緊迫感あふ展開が続きます。果たして主人公はこの最悪な一日の連鎖から抜け出すことができるのか、息もつかせぬストーリー展開に引き込まれます。",
-      "runtime_minutes": null,
-      "views_this_week": null,
-      "weeks_in_top10": 3,
-      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/ykknlvjxc9d7spvlvv0i4ds1ambw/_.jpg",
-      "netflix_watch_url": "https://www.netflix.com/jp/title/81481306",
-      "available_in_japan": true,
-      "filmarks_id": "131644"
-    },
-    {
-      "rank": 3,
-      "title_en": "Bad Day",
-      "jp_title": "バッド・デイ",
-      "year": null,
-      "genres": [
-        "コメディ",
-        "アクション"
-      ],
-      "summary": "人生の歯車が狂い出し、次々と災難が降りかかる主人公を描いた予測不能なサスペンスドラマです。思いがけないトラブルの連続から、人間の隠された本性や絆が浮き彫りになっていきます。日常が少しずつ崩壊していく緊迫感と、思わず引き込まれる展開から目が離せません。",
-      "runtime_minutes": null,
-      "views_this_week": null,
-      "weeks_in_top10": 2,
-      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/ykknlvjxc9d7spvlvv0i4ds1ambw/_.jpg",
-      "netflix_watch_url": "https://www.netflix.com/jp/title/81481306",
-      "available_in_japan": true,
-      "filmarks_id": "131644"
-    },
-    {
-      "rank": 4,
-      "title_en": "Frontline - Yokohama Bay",
-      "jp_title": "Frontline - Yokohama Bay",
-      "year": null,
-      "genres": [
-        "アクション",
-        "サスペンス"
-      ],
-      "summary": "横浜ベイエリアを舞台に、壮絶な戦いの最前線に身を置く男たちの運命を描いた緊迫のアクションサスペンス。港町の美しい景色とは裏腹に、裏社会の巨大な陰謀と予測不能な危機が主人公たちに迫る。果たして彼らはすべての罠を突破し、横浜の平和を取り戻すことができるのか。",
+      "summary": "タランティーノ監督の傑作『ワンス・アポン・ア・タイム・イン・ハリウッド』に登場したスタントマン、クリフ・ブースを主人公にしたスピンオフ企画です。ブラッド・ピット演ズ魅力的なキャラクターが再びスクリーンでどのような騒動を巻き起こすのか、映画ファンの期待が高まる話題作です。まだ日本では正式な劇場公開情報やソフト化は発表されていませんが、今後の動向から目が離せない注目の作品となっています。",
       "runtime_minutes": null,
       "views_this_week": null,
       "weeks_in_top10": 1,
-      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABQ2uXM3V6NhU3rhUou25ZImP78T40XxIiaY8pNv2UIaDbm89WgWi-mSTRlWZT_6aVPyv3SqUT7bb_nIsne_LZOrbR_YjdKIDrbgBuTUtLf8.png?r=469",
-      "netflix_watch_url": "https://www.netflix.com/search?q=Frontline%20-%20Yokohama%20Bay",
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABXjn_cpMyz7Ky9XeMeCuXwt2z1HJ56upVa0CbkurWFyU6bn44MNFBZ9nG_oLQQf9870572P9w5UTp5s6WEAJzFlJYsuFcKON71m7TFwkI4U.png?r=19d",
+      "netflix_watch_url": "https://www.netflix.com/watch/82054606",
+      "available_in_japan": true,
+      "filmarks_id": null
+    },
+    {
+      "rank": 3,
+      "title_en": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+      "jp_title": "Give Me Some Sugah",
+      "year": null,
+      "genres": [
+        "ドキュメンタリー"
+      ],
+      "summary": "ヒップホップ界における女性アーティストの歴史と、音楽業界内で彼女たちが直面してきた闘いや自己表現の変遷を多角的に捉えたドキュメンタリー作品です。独自のスタイルと圧倒的な才能でシーンを切り拓いてきたパイオニアたちの生々しい証言や、貴重なアーカイブ映像を通じて音楽の裏側に迫ります。文化的なインパクトと彼女たちの生き様に深く引き込まれる一本です。",
+      "runtime_minutes": null,
+      "views_this_week": null,
+      "weeks_in_top10": 1,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABQhXgqUZ2_3lywy6rCmueJTZmxLFXo4Fo-33GgblsZARbTEKdzp0PLR3_LfY5XD8v7zsYgdpzzt3wEu5TJwLTrQwNADiRiLbkXSsNxZXCmo.png?r=ff0",
+      "netflix_watch_url": "https://www.netflix.com/watch/82087625",
+      "available_in_japan": true,
+      "filmarks_id": null
+    },
+    {
+      "rank": 4,
+      "title_en": "Rental Family",
+      "jp_title": "Rental Family",
+      "year": null,
+      "genres": [
+        "ドラマ",
+        "コメディ"
+      ],
+      "summary": "東京を舞台に、孤独を埋めるための「レンタル家族」を営む代理出席サービスの代理人と、彼を取り巻く人々を描くヒューマンドラマ。偽りの関係を通じて人間の本当の絆や愛とは何かを問いかけ、温かな感動をもたらす注目の作品です。日本文化への深いリスペクトとユーモアを交えながら、心に染みる人間模様が丁寧に描かれています。",
+      "runtime_minutes": null,
+      "views_this_week": null,
+      "weeks_in_top10": 1,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABQ3IZmWq1Kj8vo0yo0hit_lv7S0e3XZex0hCMumgjiw463UgLw3N4hWbKr6rvdR6FNE-WXV-MKItK_0Ki5gtMHBCsysOdAQkofxD0dHL3TM.png?r=6f2",
+      "netflix_watch_url": "https://www.netflix.com/search?q=Rental%20Family",
       "available_in_japan": true,
       "filmarks_id": null
     },
     {
       "rank": 5,
-      "title_en": "Flight Risk",
-      "jp_title": "フライト・リスク",
-      "year": 2025,
-      "genres": [
-        "スリラー"
-      ],
-      "summary": "メル・ギブソンが監督を務め、マーク・ウォールバーグが主演した緊密なサスペンス・アクション。アラスカの険しい山岳地帯を舞台に、証人を護送する連邦保安官と、不審な挙動を見せるパイロットの命懸けの駆け引きを描く。限られた空間である小型機内で繰り広げられる、一瞬たりとも気が抜けない心理戦と予測不能な展開が観る者を釘付けにする。",
-      "runtime_minutes": null,
-      "views_this_week": null,
-      "weeks_in_top10": 2,
-      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/8jrk9kpii85ltk1sz9coh5nf6ono/_.jpg",
-      "netflix_watch_url": "https://www.netflix.com/jp/title/81783920",
-      "available_in_japan": true,
-      "filmarks_id": "117469"
-    },
-    {
-      "rank": 6,
-      "title_en": "Himeanole",
-      "jp_title": "ヒメアノ〜ル",
-      "year": 2016,
-      "genres": [
-        "ドラマ",
-        "サスペンス"
-      ],
-      "summary": "古谷実の同名人気マンガを森田剛主演で映画化した衝撃作。ビル清掃員として平凡な日常を送る主人公が、学生時代の同級生との再会をきっかけに、予測不能な狂気と恐怖の渦へと巻き込まれていく。人間の心の闇や底知れぬ恐怖を描き出し、観る者の倫理観を激しく揺さぶるサイコサスペンスである。",
-      "runtime_minutes": null,
-      "views_this_week": null,
-      "weeks_in_top10": 2,
-      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/zdpkhrmgw134r85osv8mjfqq5h9j/_.jpg",
-      "netflix_watch_url": "https://www.netflix.com/jp/title/80990415",
-      "available_in_japan": true,
-      "filmarks_id": "61954"
-    },
-    {
-      "rank": 7,
-      "title_en": "The Back of Shadow",
-      "jp_title": "The Back of Shadow",
+      "title_en": "The Supernatural Sweet Shop: The Movie",
+      "jp_title": "The Supernatural Sweet Shop: The Movie",
       "year": null,
       "genres": [
-        "ドラマ",
-        "ミステリー"
+        "ファンタジー",
+        "コメディ"
       ],
-      "summary": "光の届かない世界の裏側に隠された、人間たちの複雑な感情と運命の交錯を描く作品です。静かに進行する物語の中で徐々に明らかになる真実は、観る者に深い余韻と驚きをもたらします。人間の心の深淵に迫る緊密なストーリー展開が、最後まで画面から目を離せなくさせます。",
+      "summary": "不思議な力を持つお菓子屋を舞台に繰り広げられる、心温まるファンタジー映画です。ちょっと風変わりな店主が作り出す奇跡のスイーツが、訪れる人々の悩みをユニークな方法で解決していきます。クスッと笑えて最後には優しい気持ちになれる、極上のエンターテインメント作品をぜひご覧ください。",
       "runtime_minutes": null,
       "views_this_week": null,
-      "weeks_in_top10": 2,
-      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABcNkwmCayUv_ulLiKTJK5TzWnPgO56cpK9fUBmipDUgmcrCQ-NXryFJCxPyyvlBhv5k8zuulIMu1Nbqfb8dG9XmfGnL5OKKeSbL_hO8dMgg.png?r=cc4",
-      "netflix_watch_url": "https://www.netflix.com/search?q=The%20Back%20of%20Shadow",
+      "weeks_in_top10": 1,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABY1CphZkEpIPybGLLZniSM0kgIUm-wdSaEKWJi1tN74FW6w2RoVMkpoU8BBkWOHb1gNOVM74KV_ee4OF6f8-YIzv_-cNahB4N64H0-O0gWA.png?r=d9a",
+      "netflix_watch_url": "https://www.netflix.com/search?q=The%20Supernatural%20Sweet%20Shop%3A%20The%20Movie",
       "available_in_japan": true,
       "filmarks_id": null
     },
     {
-      "rank": 8,
-      "title_en": "EVANGELION:1.11 You Are (Not) Alone.",
-      "jp_title": "ヱヴァンゲリヲン新劇場版:序",
-      "year": 2007,
-      "genres": [
-        "アニメ",
-        "SF"
-      ],
-      "summary": "謎の敵「使徒」が襲来した世界を舞台に、偶然にも人型決戦兵器エヴァンゲリオンのパイロットとなった少年・碇シンジの戦いを描く。日本アニメ史を塗り替えた伝説的テレビシリーズを、最新のデジタル技術と新たな展開で再構築した新劇場版シリーズの第1作。圧倒的な映像美と迫力のバトル描写で観る者を釘付けにします。",
-      "runtime_minutes": null,
-      "views_this_week": null,
-      "weeks_in_top10": 1,
-      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/go2tnbsr5apwcurmqnt288zb1sgc/_.jpg",
-      "netflix_watch_url": "https://www.netflix.com/jp/title/83162991",
-      "available_in_japan": true,
-      "filmarks_id": "38021"
-    },
-    {
-      "rank": 9,
-      "title_en": "Kandahar",
-      "jp_title": "カンダハル 突破せよ",
-      "year": 2023,
-      "genres": [
-        "アクション",
-        "スリラー"
-      ],
-      "summary": "敵陣の真っ只中で機密任務を遂行していたCIA工作員トムは、作戦の失敗によって正体を暴かれ、危険な砂漠地帯に取り残されてしまう。過酷な追跡が迫る中、彼に残された唯一の希望は、遠く離れたカンダハルの抽出ポイントへ辿り着くことだった。臨場感あふれる銃撃戦と極限のサバイバルを描いた、ノンストップ・アクション大作である。",
-      "runtime_minutes": null,
-      "views_this_week": null,
-      "weeks_in_top10": 1,
-      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/nqq1a3zd9owg7kbvsw2tavasthvn/_.jpeg",
-      "netflix_watch_url": "https://www.netflix.com/jp/title/81658876",
-      "available_in_japan": true,
-      "filmarks_id": "108611"
-    },
-    {
-      "rank": 10,
+      "rank": 6,
       "title_en": "EVANGELION:3.0+1.01 Thrice Upon a Time",
       "jp_title": "シン・エヴァンゲリオン劇場版",
       "year": 2021,
@@ -365,11 +290,84 @@
       "summary": "赤く染まったパリで旧ネルフの戦闘員たちと戦うヴィレのクルーたちは、人類補完計画を阻止するため最後の戦いに挑む。ニア-3で生き残ったシンジ、アスカ、レイの運命が交錯し、物語はかつてないスケールで最終局面へと向かう。長年愛されてきたシリーズの完結編であり、すべての謎と戦いに終止符が打たれる感動の傑作である。",
       "runtime_minutes": null,
       "views_this_week": null,
-      "weeks_in_top10": 1,
+      "weeks_in_top10": 2,
       "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/t6p4wnlg2jdhwx8k3rg8umpzk42c/_.jpg",
       "netflix_watch_url": "https://www.netflix.com/jp/title/83163001",
       "available_in_japan": true,
       "filmarks_id": "63130"
+    },
+    {
+      "rank": 7,
+      "title_en": "Greenland",
+      "jp_title": "グリーンランド -地球最後の2日間-",
+      "year": 2020,
+      "genres": [
+        "アクション",
+        "SF",
+        "パニック"
+      ],
+      "summary": "巨大彗星の地球衝突が迫る中、人類滅亡のカウントダウンが始まった。建築技師のジョンは、政府に選ばれた家族と共に、唯一の安全地帯とされるグリーンランドの地下シェルターを目指して決死の逃避行を繰り広げる。愛する家族を守るため、極限状態の中で人間模様とサバイバルを描いた衝撃のパニック・スリラー。",
+      "runtime_minutes": null,
+      "views_this_week": null,
+      "weeks_in_top10": 4,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABen7ZGyr6jlm9o84bxK5fg2__49Dv9_1exYW1E2TVehl2hAPPeELPWtGwCs8tJJnpkVCIVrQlGxpZSdJk2vHGEBm9cxy0blB8Q6jeSSoi-g.png?r=364",
+      "netflix_watch_url": "https://www.netflix.com/search?q=%E3%82%B0%E3%83%AA%E3%83%BC%E3%83%B3%E3%83%A9%E3%83%B3%E3%83%89%20-%E5%9C%B0%E7%90%83%E6%9C%80%E5%BE%8C%E3%81%AE2%E6%97%A5%E9%96%93-",
+      "available_in_japan": true,
+      "filmarks_id": null
+    },
+    {
+      "rank": 8,
+      "title_en": "Give Me Some Sugah",
+      "jp_title": "Give Me Some Sugah",
+      "year": null,
+      "genres": [
+        "短編映画",
+        "コメディ"
+      ],
+      "summary": "日常の些細な出来事や人間関係をユーモラスかつ軽快に描いた注目の短編作品です。限られた時間の中で繰り広げられる登場人物たちのコミカルなやり取りや、予想外の展開が観る者を飽きさせません。思わずクスリと笑えて温かい気持ちになれる、ちょっとした息抜きに最適な一作です。",
+      "runtime_minutes": null,
+      "views_this_week": null,
+      "weeks_in_top10": 1,
+      "poster_url": "https://dnm.nflximg.net/api/v6/R1-E6Jq5Y2rzZ1FaopAPo_d57E0/AAAABfXNUrbG8KgdK6cdD6YXK_ZWeg_TasRDrV0SndhTv3cZEDZ18gaacda_-F70zaW41qqwnDXb2uZZ5ECzp2QOIzcy75mUpi-ZhClHJoN6Jsw.png?r=c15",
+      "netflix_watch_url": "https://www.netflix.com/search?q=Give%20Me%20Some%20Sugah",
+      "available_in_japan": true,
+      "filmarks_id": null
+    },
+    {
+      "rank": 9,
+      "title_en": "EVANGELION:1.11 You Are (Not) Alone.",
+      "jp_title": "ヱヴァンゲリヲン新劇場版:序",
+      "year": 2007,
+      "genres": [
+        "アニメ",
+        "SF"
+      ],
+      "summary": "謎の敵「使徒」が襲来した世界を舞台に、偶然にも人型決戦兵器エヴァンゲリオンのパイロットとなった少年・碇シンジの戦いを描く。日本アニメ史を塗り替えた伝説的テレビシリーズを、最新のデジタル技術と新たな展開で再構築した新劇場版シリーズの第1作。圧倒的な映像美と迫力のバトル描写で観る者を釘付けにします。",
+      "runtime_minutes": null,
+      "views_this_week": null,
+      "weeks_in_top10": 2,
+      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/go2tnbsr5apwcurmqnt288zb1sgc/_.jpg",
+      "netflix_watch_url": "https://www.netflix.com/jp/title/83162991",
+      "available_in_japan": true,
+      "filmarks_id": "38021"
+    },
+    {
+      "rank": 10,
+      "title_en": "EVANGELION:2.22 You Can (Not) Advance.",
+      "jp_title": "ヱヴァンゲリヲン新劇場版:破",
+      "year": 2009,
+      "genres": [
+        "アニメ",
+        "SF"
+      ],
+      "summary": "謎の敵「使徒」に対抗するため、汎用人型決戦兵器エヴァンゲリオンに乗り込む少年少女たちの戦いを描く大ヒットアニメ映画の第2作です。新キャラクターの参戦や新たなエヴァの登場により、物語は予測不能な展開へと加速していきます。圧倒的な迫力で描かれる戦闘シーンと、登場人物たちの人間ドラマから目が離せません。",
+      "runtime_minutes": null,
+      "views_this_week": null,
+      "weeks_in_top10": 1,
+      "poster_url": "https://d2ueuvlup6lbue.cloudfront.net/variants/production/store/fitpad/300/420/9gotopz7kr5s5rt04jka2s6lpvo3/_.jpg",
+      "netflix_watch_url": "https://www.netflix.com/jp/title/70129020",
+      "available_in_japan": true,
+      "filmarks_id": "6191"
     }
   ]
 }
